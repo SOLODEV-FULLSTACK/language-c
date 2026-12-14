@@ -1,27 +1,27 @@
 #include <stdio.h>
 // declaration de structure et synonume rationnel
-struct rationnel{
+typedef struct rationnel{
     int numerateur;
     int denominateur;
-}rationnel r;
+}rationnel;
 // fonction creer
 rationnel creer(){
  rationnel r;
-    printf("Saisir le numerateur");
+    printf("Saisir le numerateur :");
     scanf("%d",&r.numerateur);
     do{
-        printf("Saisir le denominateur");
+        printf("Saisir le denominateur :");
         scanf("%d",&r.denominateur);
         if(r.denominateur == 0){
             printf("Le nombre superieur zero");
         }
-    }( while r.denominateur == 0);
+    }while (r.denominateur == 0);
     return r;
 }
 // fonction afficher
-void affiche(rationnel r){
-    rationnel r;
-    printf("%d/%d",r.numerateur,r.denominateur);
+void afficher(rationnel r){
+    
+    printf("%d/%d\n",r.numerateur,r.denominateur);
 }
 // fonction produit
 rationnel produit(rationnel r1,rationnel r2){
